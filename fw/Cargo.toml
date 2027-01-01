@@ -24,7 +24,7 @@ log = "0.4"
 embassy-executor = "0.10"
 embassy-futures = "0.1"
 embassy-time = "0.5"
-embassy-sync = "0.8"
+embassy-sync = "0.9"
 esp-backtrace = { version = "0.20", features = ["panic-handler", "println", "custom-halt"] }
 esp-hal = { version = "~1.2", features = ["log-04", "unstable", "exception-handler"] }
 esp-rtos = { version = "0.4", features = ["esp-radio", "embassy"] }

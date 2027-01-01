@@ -20,7 +20,7 @@ soil-sensor-core = { path = "../core" }
 # has to build for the bare-metal target as well as the host. Only the
 # simulation crate may turn `os` on, and only for the host.
 rs-matter = { version = "0.4", default-features = false, features = ["log"] }
-embassy-sync = "0.8"
+embassy-sync = "0.9"
 log = "0.4"
 
 [target.'cfg(not(target_os = "none"))'.dev-dependencies]
